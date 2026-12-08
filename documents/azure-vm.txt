@@ -1,0 +1,14 @@
+Azure Virtual Machines provide scalable
+compute resources.
+
+For VM connectivity problems, verify the
+Network Security Group rules.
+
+Check whether the correct inbound port is allowed.
+
+Verify the VM power state and private IP address.
+
+Use Azure Boot Diagnostics to troubleshoot
+boot problems.
+
+Azure Monitor can be used to monitor VM metrics.

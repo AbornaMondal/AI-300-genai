@@ -1,0 +1,15 @@
+Terraform is an Infrastructure as Code tool.
+
+Terraform uses state files to track deployed
+infrastructure.
+
+The terraform init command initializes the
+working directory and downloads providers.
+
+The terraform plan command previews infrastructure
+changes.
+
+The terraform apply command deploys the changes.
+
+Store remote state securely using an Azure
+Storage Account and configure state locking.

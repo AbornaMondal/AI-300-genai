@@ -1,0 +1,14 @@
+Azure Kubernetes Service (AKS) is a managed
+Kubernetes service.
+
+If an application cannot access Azure Key Vault,
+first verify the workload identity configuration.
+
+Check whether the Kubernetes service account
+is correctly associated with the managed identity.
+
+Verify that the identity has the required
+Key Vault Secrets User role.
+
+Check network connectivity and private DNS
+resolution for the Key Vault private endpoint.
